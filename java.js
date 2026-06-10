@@ -9,3 +9,6 @@ let conectado=true;//ejercicio4
 let nota=8.5, nota2=9.0, nota3=7.5;//ejercicio5
 
 let listaAlumnos="Juan, Pedro, Ana";//ejercicio6
+
+let materiaFavorita="Matemáticas";//ejercicio7
+
