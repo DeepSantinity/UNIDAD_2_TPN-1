@@ -16,3 +16,7 @@ let cantidadEntradas=0;//ejercicio8
         cantidadEntradas ++;
 
 let ANIO_FUNDACION=1990;//ejercicio9
+
+let valor=0;//ejercicio10
+    valor += 10;
+console.log(valor);
