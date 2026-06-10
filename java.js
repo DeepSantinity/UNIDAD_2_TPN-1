@@ -27,3 +27,11 @@ let NATURALES=[];       //ejercicio11
     NATURALES.push(i);
  }
  console.log(NATURALES);
+
+let IMPARES=[]; let valorInicio = 35;     //Ejercicio12
+for (let i = 0; i < 18; i++) {
+    IMPARES.push(valorInicio);
+    valorInicio -= 2; 
+}
+console.log("Contenido del arreglo IMPARES:", IMPARES);
+
