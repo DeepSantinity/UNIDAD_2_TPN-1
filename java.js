@@ -14,3 +14,5 @@ let materiaFavorita="Matemáticas";//ejercicio7
 
 let cantidadEntradas=0;//ejercicio8
         cantidadEntradas ++;
+
+let ANIO_FUNDACION=1990;//ejercicio9
