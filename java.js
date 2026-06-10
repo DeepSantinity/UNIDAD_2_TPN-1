@@ -12,3 +12,5 @@ let listaAlumnos="Juan, Pedro, Ana";//ejercicio6
 
 let materiaFavorita="Matemáticas";//ejercicio7
 
+let cantidadEntradas=0;//ejercicio8
+        cantidadEntradas ++;
