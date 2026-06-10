@@ -20,3 +20,10 @@ let ANIO_FUNDACION=1990;//ejercicio9
 let valor=0;//ejercicio10
     valor += 10;
 console.log(valor);
+
+
+let NATURALES=[];       //ejercicio11
+ for(let i=1; i<=18; i++){
+    NATURALES.push(i);
+ }
+ console.log(NATURALES);
