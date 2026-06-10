@@ -5,3 +5,5 @@ let diasemana=7//ejercicio2
 let TemperaturaActual=25//ejercicio3
 
 let conectado=true//ejercicio4
+
+let nota=8.5, nota2=9.0, nota3=7.5//ejercicio5
