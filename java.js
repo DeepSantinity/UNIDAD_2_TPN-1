@@ -35,3 +35,12 @@ for (let i = 0; i < 18; i++) {
 }
 console.log(IMPARES);
 
+let Resultado=[];   //Ejercicio13
+for (let i=0; i<3; i++){
+    Resultado.push(NATURALES[i]);
+}
+for (let i=IMPARES.length-3; i<IMPARES.length; i++){
+    Resultado.push(IMPARES[i]);
+}
+console.log(Resultado);
+
